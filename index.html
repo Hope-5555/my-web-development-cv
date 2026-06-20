@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Amos Kabba Kamara - Resume</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+      }
+
+      @media print {
+        body {
+          background: white;
+        }
+
+        .container {
+          box-shadow: none;
+          margin: 0;
+          width: 100%;
+        }
+      }
+
+      body {
+        background: #f4f6f9;
+      }
+
+      .container {
+        display: flex;
+        max-width: 1100px;
+        margin: 20px auto;
+        background: #fff;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+      }
+
+      /* LEFT SIDE */
+      .left {
+        width: 35%;
+        background: #3f5f8a;
+        color: white;
+        padding: 20px;
+        text-align: center;
+      }
+
+      .profile-img {
+        width: 140px;
+        height: 140px;
+        border-radius: 50%;
+        border: 5px solid white;
+        object-fit: cover;
+
+        margin: 20px 0;
+      }
+
+      .left h2 {
+        margin-top: 10px;
+      }
+
+      .section {
+        margin-top: 25px;
+        text-align: left;
+      }
+
+      .section h3 {
+        border-bottom: 1px solid #ddd;
+        padding-bottom: 5px;
+        margin-bottom: 10px;
+      }
+
+      .section p {
+        font-size: 14px;
+        margin: 5px 0;
+      }
+
+      /* RIGHT SIDE */
+      .right {
+        width: 65%;
+        padding: 30px;
+      }
+
+      .right h2 {
+        color: #3f5f8a;
+        margin-bottom: 10px;
+        border-bottom: 2px solid #ddd;
+        padding-bottom: 5px;
+      }
+
+      .right p {
+        margin: 10px 0;
+        line-height: 1.6;
+      }
+
+      .item {
+        margin-bottom: 15px;
+      }
+
+      .item span {
+        float: right;
+        color: #555;
+      }
+
+      /* SKILL DOTS */
+      .dots {
+        display: inline-block;
+      }
+
+      .dot {
+        height: 8px;
+        width: 8px;
+        margin: 2px;
+        background: #ccc;
+        border-radius: 50%;
+        display: inline-block;
+      }
+
+      .active {
+        background: #fff;
+      }
+
+      /* FOOTER */
+      .footer {
+        margin-top: 30px;
+        font-size: 13px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <!-- LEFT -->
+      <div class="left">
+        <h2>Amos Kabba Kamara</h2>
+        <img src="image/profile.jpg" class="profile-img" />
+
+        <div class="section">
+          <h3>Personal Details</h3>
+          <p>Email: amoskabbakamaradev@gmail.com</p>
+          <p>Phone: 099 50 98 65</p>
+          <p>Location: Freetown</p>
+          <p>Gender: Male</p>
+          <p>Nationality: Sierra Leonean</p>
+        </div>
+
+        <div class="section">
+          <h3>Skills</h3>
+          <p>HTML5</p>
+          <div class="dots">
+            <span class="dot active"></span>
+            <span class="dot active"></span>
+            <span class="dot active"></span>
+            <span class="dot active"></span>
+            <span class="dot active"></span>
+          </div>
+
+          <p>CSS3</p>
+          <div class="dots">
+            <span class="dot active"></span>
+            <span class="dot active"></span>
+            <span class="dot active"></span>
+            <span class="dot active"></span>
+            <span class="dot"></span>
+          </div>
+
+          <p>JavaScript</p>
+          <div class="dots">
+            <span class="dot active"></span>
+            <span class="dot active"></span>
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+          </div>
+        </div>
+
+        <div class="section">
+          <h3>Languages</h3>
+          <p>English</p>
+        </div>
+
+        <div class="section">
+          <h3>Hobbies</h3>
+          <p>Coding</p>
+          <p>Music</p>
+        </div>
+      </div>
+
+      <!-- RIGHT -->
+      <div class="right">
+        <h2>Profile</h2>
+        <p>
+          A Front-End Developer with strong skills in HTML, CSS, and JavaScript.
+          Focused on building responsive and user-friendly websites.
+        </p>
+
+        <h2>Education</h2>
+        <div class="item">
+          <strong>Junior Secondary School</strong>
+          <span>2015 - 2017</span>
+          <p>Albert Academy, Freetown</p>
+        </div>
+
+        <div class="item">
+          <strong>Senior Secondary School</strong>
+          <span>2018 - 2020</span>
+          <p>National Pentecostal Secondary School</p>
+        </div>
+
+        <h2>Courses</h2>
+        <p>Graphic Design</p>
+        <p>Digital Literacy</p>
+        <p>Front-End Development</p>
+        <p>Cyber Security</p>
+
+        <h2>Certificates</h2>
+        <div class="item">
+          <strong>Digital Literacy</strong>
+          <span>Jan 2026</span>
+          <p>Knowledge of computer usage</p>
+        </div>
+
+        <div class="item">
+          <strong>WordPress</strong>
+          <span>Feb 2026</span>
+          <p>Building websites without coding</p>
+        </div>
+
+        <div class="item">
+          <strong>Front-End Development</strong>
+          <p>Building interactive user interfaces</p>
+        </div>
+
+        <div class="item">
+          <strong>Graphic Design</strong>
+          <span>Feb 2024</span> <br />
+          <span>May 2026</span>
+          <p>Designing flyers, posters, etc.</p>
+        </div>
+
+        <div class="footer">
+          <p>Freetown, May 4, 2026</p>
+          <p>
+            I consent to the processing of my personal data for recruitment
+            purposes.
+          </p>
+        </div>
+      </div>
+    </div>
+    <button
+      onclick="downloadPDF()"
+      style="
+        position: fixed;
+        top: 20px;
+        right: 20px;
+        padding: 10px 15px;
+        background: #3f5f8a;
+        color: white;
+        border: none;
+        cursor: pointer;
+      "
+    >
+      Download CV
+    </button>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+
+    <script>
+      function downloadPDF() {
+        const element = document.querySelector(".container");
+
+        const opt = {
+          margin: 0,
+          filename: "Amos_Kabba_Kamara_CV.pdf",
+          image: { type: "jpeg", quality: 1 },
+          html2canvas: { scale: 2 },
+          jsPDF: { unit: "mm", format: "a4", orientation: "portrait" },
+        };
+
+        html2pdf().set(opt).from(element).save();
+      }
+    </script>
+  </body>
+</html>
